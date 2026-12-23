@@ -1,0 +1,9 @@
+model,SEX,default,removed,added,net,changed
+rf,1,0,103,84,-19,187
+rf,1,1,35,31,-4,66
+rf,2,0,154,119,-35,273
+rf,2,1,40,49,9,89
+lr_reweighted,1,0,3,3,0,6
+lr_reweighted,1,1,1,0,-1,1
+lr_reweighted,2,0,3,5,2,8
+lr_reweighted,2,1,2,0,-2,2

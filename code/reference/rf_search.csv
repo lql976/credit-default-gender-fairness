@@ -1,0 +1,4 @@
+min_samples_leaf,validation_auc,selected
+1,0.748454,False
+5,0.758801,False
+10,0.763747,True

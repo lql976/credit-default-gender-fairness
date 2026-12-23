@@ -1,0 +1,13 @@
+split,SEX,nondefault_n,default_n,total_n
+all,1,9015,2873,11888
+all,2,14349,3763,18112
+all,all,23364,6636,30000
+train,1,6311,2011,8322
+train,2,10044,2634,12678
+train,all,16355,4645,21000
+validation,1,1352,431,1783
+validation,2,2153,564,2717
+validation,all,3505,995,4500
+test,1,1352,431,1783
+test,2,2152,565,2717
+test,all,3504,996,4500

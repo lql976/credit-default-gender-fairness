@@ -1,0 +1,111 @@
+{
+  "german": {
+    "missing_cells": 0,
+    "rows": 1000,
+    "sha256": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f"
+  },
+  "seed": 42,
+  "split_sizes": {
+    "test": 4500,
+    "train": 21000,
+    "validation": 4500
+  },
+  "taiwan": {
+    "duplicate_ids": 0,
+    "extra_education_codes": {
+      "0": 14,
+      "5": 280,
+      "6": 51
+    },
+    "extra_marriage_code_0": 54,
+    "missing_cells": 0,
+    "negative_bill_cells": {
+      "BILL_AMT1": 590,
+      "BILL_AMT2": 669,
+      "BILL_AMT3": 655,
+      "BILL_AMT4": 675,
+      "BILL_AMT5": 655,
+      "BILL_AMT6": 688
+    },
+    "repayment_codes": {
+      "PAY_0": [
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "PAY_2": [
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "PAY_3": [
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "PAY_4": [
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "PAY_5": [
+        -2,
+        -1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "PAY_6": [
+        -2,
+        -1,
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "rows": 30000,
+    "sha256": "70b04919874ce71492cd9e08e7bad15389a104e79bebf7811bf338ee89947b20"
+  }
+}
